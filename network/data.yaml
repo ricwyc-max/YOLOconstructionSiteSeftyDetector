@@ -1,0 +1,21 @@
+# 数据集配置文件 - Construction Site Safety Dataset
+# 基于YOLOv8的安全帽识别系统
+
+names:
+  0: Hardhat          # 安全帽
+  1: Mask             # 口罩
+  2: NO-Hardhat       # 未戴安全帽
+  3: NO-Mask          # 未戴口罩
+  4: NO-Safety Vest   # 未穿安全背心
+  5: Person           # 人员
+  6: Safety Cone      # 安全锥
+  7: Safety Vest      # 安全背心
+  8: machinery        # 机械
+  9: vehicle          # 车辆
+
+nc: 10
+
+# 数据集路径
+train: ./archive/css-data/train/images
+val: ./archive/css-data/valid/images
+test: ./archive/css-data/test/images
